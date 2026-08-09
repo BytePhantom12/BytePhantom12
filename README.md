@@ -1,212 +1,217 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9A7&height=220&section=header&text=Muwafak%20Abubakar&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Data%20%26%20AI%20Enthusiast%20%7C%20Computer%20Science%20Student&descAlignY=58&descSize=17" width="100%"/>
+# 👋 Muwafak Abubakar
 
-<a href="https://github.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=800&color=00C9A7&center=true&vCenter=true&width=700&lines=Building+scalable+full-stack+applications;Python+%7C+FastAPI+%7C+Node.js+%7C+React;Data+Analytics+%7C+AI+%7C+Machine+Learning;Turning+real-world+problems+into+software+solutions+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+### Backend Developer • Data Analyst • Computer Science Student
+
+**Building reliable backend systems and turning data into actionable insights.**
 
 <br/>
 
-<a href="https://github.com/">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/bytephantom12">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-Me-2C5364?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:uwafaqabubakr11@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0F2027?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/muwafak-abubakar-8504822a1/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=bytephantom12&style=flat-square&color=00C9A7&label=PROFILE+VIEWS"/>
 
 </div>
 
-<br/>
+---
 
 ## 👨‍💻 About Me
 
+I'm a **Computer Science student at Albukhary International University (AIU), Malaysia**, focused on **backend development and data analytics**.
+
+I enjoy building REST APIs, working with databases, cleaning and analyzing datasets, and transforming data into meaningful insights that support better decisions.
+
+My core interests include:
+
+* ⚙️ Backend Development
+* 📊 Data Analytics
+* 🐍 Python Development
+* 🗄️ Database Systems
+* 🔌 REST API Development
+* 📈 Data Visualization
+* 🤖 Machine Learning Fundamentals
+
+I'm working toward becoming a **strong backend developer and data analyst**, with the ability to build reliable systems and use data to understand and solve real-world problems.
+
+---
+
+## 🧑‍💻 Developer Profile
+
 ```python
 class MuwafakAbubakar:
-    def __init__(self):
-        self.name = "Muwafak Abubakar"
-        self.role = "Computer Science Student & Full-Stack Developer"
-        self.university = "Albukhary International University"
-        self.degree = "Bachelor of Computer Science (Honours)"
+    name = "Muwafak Abubakar"
+    role = "Backend Developer & Data Analyst"
 
-        self.stack = [
-            "Python",
-            "JavaScript",
-            "TypeScript",
-            "FastAPI",
-            "Node.js",
-            "React",
-            "Next.js",
-            "SQL",
-            "PostgreSQL",
-            "MongoDB"
-        ]
+    education = {
+        "degree": "BSc Computer Science (Honours)",
+        "university": "Albukhary International University"
+    }
 
-        self.interests = [
-            "Full-Stack Development",
-            "Backend Engineering",
-            "Data Analytics",
-            "Artificial Intelligence",
-            "Machine Learning"
-        ]
+    backend = [
+        "Python",
+        "FastAPI",
+        "Node.js",
+        "Express.js",
+        "REST APIs"
+    ]
 
-        self.currently_learning = [
-            "Docker",
-            "Cloud Deployment",
-            "Advanced Backend Development",
-            "AI/ML Engineering"
-        ]
+    analytics = [
+        "Python",
+        "SQL",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Jupyter"
+    ]
 
-    def mission(self):
-        return "Building practical software that solves real-world problems"
+    databases = [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "SQLite",
+        "Redis"
+    ]
 
-    def say_hi(self):
-        print("Let's build something impactful together 🚀")
+    currently_learning = [
+        "Docker",
+        "Cloud Deployment",
+        "Backend Architecture",
+        "Data Analytics"
+    ]
 ```
 
-I'm a **Computer Science student and Full-Stack Developer** at **Albukhary International University (AIU), Malaysia**, with a strong interest in backend engineering, data analytics, artificial intelligence, and machine learning.
+---
 
-I enjoy building applications from the ground up, designing APIs and databases, working with data, and turning ideas into practical software products. My current focus is becoming a **data-driven full-stack engineer** with strong backend and AI/ML capabilities.
+## 🛠️ Technical Skills
 
-I'm particularly interested in building software that doesn't just work, but solves meaningful real-world problems. 🚀
+### 🐍 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,bash&theme=dark"/>
+</p>
+
+**Python • JavaScript • TypeScript • Java • SQL • Bash**
+
+---
+
+### ⚙️ Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,django&theme=dark"/>
+</p>
+
+**FastAPI • Node.js • Express.js • Django • REST APIs**
+
+* REST API development
+* CRUD operations
+* Authentication & authorization
+* API integration
+* Request validation
+* Error handling
+* Backend architecture
+* Database integration
+* API testing with Postman
+
+---
+
+### 📊 Data Analytics
+
+**Python • SQL • Pandas • NumPy • Matplotlib • Jupyter**
+
+* Data cleaning
+* Data preprocessing
+* Exploratory Data Analysis (EDA)
+* SQL querying
+* Statistical analysis
+* Data visualization
+* Feature engineering
+* Dataset transformation
+* Insight generation
+* Reporting and interpretation
+
+---
+
+### 🗄️ Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,redis&theme=dark"/>
+</p>
+
+**PostgreSQL • MySQL • MongoDB • SQLite • Redis**
+
+* Relational database design
+* SQL queries
+* Data modeling
+* CRUD operations
+* Database integration
+* NoSQL fundamentals
+
+---
+
+### 🤖 Machine Learning
+
+**Scikit-learn • Pandas • NumPy • Matplotlib • Jupyter**
+
+Familiar with:
+
+* Classification
+* Regression
+* Logistic Regression
+* K-Nearest Neighbors
+* Decision Trees
+* Random Forest
+* Model evaluation
+* Confusion matrices
+* ROC/AUC
+* Feature importance
+* SMOTE
+* PCA fundamentals
+
+---
+
+### 🔧 Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,vercel&theme=dark"/>
+</p>
+
+**Git • GitHub • Docker • Linux • VS Code • Postman • Vercel**
+
+---
+
+## 📚 Currently Learning
+
+| Area                  | Focus                                                |
+| :-------------------- | :--------------------------------------------------- |
+| ⚙️ **Backend**        | API architecture, scalable services & best practices |
+| 📊 **Data Analytics** | Advanced analysis, visualization & reporting         |
+| 🐳 **DevOps**         | Docker, deployment & development workflows           |
+| 🗄️ **Databases**     | Database design, optimization & integration          |
 
 ---
 
 ## 🎓 Education
 
-**Albukhary International University (AIU), Malaysia**
+### 🇲🇾 Albukhary International University
 
 **Bachelor of Computer Science (Honours)**
 
-Currently completing my undergraduate studies with a focus on software development, data, artificial intelligence, and modern computing technologies.
+Malaysia
 
----
+Currently completing my undergraduate studies with interests in:
 
-## 📊 Snapshot
-
-<div align="center">
-
-|        💻 Focus        | 🐍 Primary Language |     🚀 Backend    |      📊 Data & AI      |
-| :--------------------: | :-----------------: | :---------------: | :--------------------: |
-| Full-Stack Development |        Python       | FastAPI • Node.js | Data Science • ML • AI |
-
-</div>
-
----
-
-## 🔧 Tech Stack
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,html,css,sql,bash&theme=dark" />
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&theme=dark" />
-
-### Backend & APIs
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,django&theme=dark" />
-
-### Databases
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis&theme=dark" />
-
-### Data, AI & Machine Learning
-
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
-
-**Pandas • NumPy • Scikit-learn • Jupyter • Matplotlib**
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,vercel&theme=dark" />
-
-</div>
-
----
-
-## 🏗️ Featured Projects
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🛒 AIU Campus Microstore Platform</h3>
-      <p align="center">
-        A multi-vendor e-commerce and service-booking platform designed for the university community.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-      </p>
-    </td>
-
-```
-<td width="50%" valign="top">
-  <h3 align="center">💰 Adaptive Pricing ML Project</h3>
-  <p align="center">
-    A machine learning approach to adaptive e-commerce pricing using demand and price elasticity.
-  </p>
-  <p align="center">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  </p>
-</td>
-```
-
-  </tr>
-
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">📊 Risk Prediction ML Project</h3>
-      <p align="center">
-        A machine learning project exploring risk factors and predictive modeling using classification algorithms.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/ML-Scikit--Learn-F7931E?style=flat-square"/>
-      </p>
-    </td>
-
-```
-<td width="50%" valign="top">
-  <h3 align="center">🌐 Full-Stack Portfolio Platform</h3>
-  <p align="center">
-    A full-stack portfolio system with authentication, APIs, database integration, file uploads, and cloud media storage.
-  </p>
-  <p align="center">
-    <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-  </p>
-</td>
-```
-
-  </tr>
-</table>
-
-</div>
-
----
-
-## 🧠 What I'm Currently Exploring
-
-* 🤖 Artificial Intelligence & Machine Learning
-* 📊 Data Analytics and Data-Driven Applications
-* ⚙️ Backend Engineering with FastAPI and Node.js
-* 🗄️ Database Design and API Architecture
-* 🐳 Docker and containerized applications
-* ☁️ Cloud deployment and production systems
-* ⚛️ Modern React and full-stack application development
+**Backend Engineering • Data Analytics • Software Engineering • Artificial Intelligence**
 
 ---
 
@@ -214,13 +219,9 @@ Currently completing my undergraduate studies with a focus on software developme
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00C9A7&icon_color=00C9A7&text_color=c9d1d9" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=bytephantom12&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C9A7&icon_color=00C9A7&text_color=C9D1D9" height="170"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true&background=0D1117&ring=00C9A7&fire=00C9A7&currStreakLabel=00C9A7" height="165"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00C9A7&text_color=c9d1d9" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bytephantom12&layout=compact&hide_border=true&bg_color=0D1117&title_color=00C9A7&text_color=C9D1D9" height="170"/>
 
 </div>
 
@@ -230,41 +231,91 @@ Currently completing my undergraduate studies with a focus on software developme
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="snake animation"/>
+<img src="https://raw.githubusercontent.com/bytephantom12/bytephantom12/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake"/>
 
 </div>
 
 ---
 
-## 💡 What I Bring
+## 🏆 Certifications & Education
 
-* ✅ Full-stack development across frontend and backend
-* ✅ Strong Python and API development skills
-* ✅ Experience working with relational and NoSQL databases
-* ✅ Data analysis and machine learning experience
-* ✅ Ability to turn real-world problems into technical solutions
-* ✅ Clean, maintainable, and scalable code
-* ✅ Strong willingness to learn and adapt
-* ✅ Experience working across software development and data-focused projects
+* 🎓 **Bachelor of Computer Science (Honours)** — Albukhary International University
+* 🤖 **Microsoft AI Certification**
+* 💻 **Great Learning Academy — Computer Fundamentals**
 
 ---
 
-## 🏆 Certifications & Learning
+## 💼 What I Bring
 
-* **Microsoft AI Certification**
-* **Great Learning Academy – Computer Fundamentals**
-* **Albukhary International University – Bachelor of Computer Science (Honours)**
-* **Data Science, Machine Learning & Full-Stack Development Projects**
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Backend
+
+* Python backend development
+* REST API design
+* FastAPI & Node.js
+* Database-driven applications
+* Authentication & authorization
+* API testing
+* Git & version control
+
+</td>
+
+<td width="50%" valign="top">
+
+### 📊 Data
+
+* Python data analysis
+* SQL querying
+* Data cleaning
+* Exploratory Data Analysis
+* Data visualization
+* Statistical analysis
+* Machine learning fundamentals
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎯 Career Direction
+## 🎯 Career Focus
 
-I'm building toward a career at the intersection of:
+### ⚙️ Backend Development
 
-**Software Engineering × Data × Artificial Intelligence**
+Building APIs, backend services, database-driven applications, and reliable software systems using **Python, FastAPI, Node.js, and SQL**.
 
-My long-term goal is to develop systems that combine robust backend engineering with data and machine learning to create intelligent, scalable applications.
+### 📊 Data Analytics
+
+Using **Python, SQL, Pandas, and visualization tools** to clean, analyze, interpret, and communicate insights from data.
+
+### 🔗 Data-Driven Applications
+
+Combining backend engineering and data analytics to build applications that collect, process, and make better use of data.
+
+---
+
+## 🚀 My Direction
+
+```text
+                    COMPUTER SCIENCE
+                          │
+              ┌───────────┴───────────┐
+              │                       │
+              ▼                       ▼
+       BACKEND DEVELOPMENT      DATA ANALYTICS
+              │                       │
+       Python • APIs            Python • SQL
+       FastAPI • Node.js        Pandas • NumPy
+       PostgreSQL • MongoDB     Visualization
+              │                       │
+              └───────────┬───────────┘
+                          │
+                          ▼
+                DATA-DRIVEN SYSTEMS
+```
 
 ---
 
@@ -272,22 +323,20 @@ My long-term goal is to develop systems that combine robust backend engineering 
 
 <div align="center">
 
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:uwafaqabubakr11@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/muwafak-abubakar-8504822a1/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://github.com/">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/bytephantom12">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<i>Building today. Learning every day. Creating technology that matters. 🚀</i>
+**Open to internships, collaborations, and opportunities in Backend Development & Data Analytics.**
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,50:2C5364,100:0F2027&height=100&section=footer" width="100%"/>
