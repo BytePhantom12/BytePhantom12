@@ -1,45 +1,39 @@
 <div align="center">
-  <img src="assets/profile-header.svg" width="100%" alt="Muwafak Abubakar — Data Analytics, Backend Engineering, Applied AI" />
-  <p><a href="https://github.com/BytePhantom12?tab=repositories">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/muwafak-abubakar-8504822a1/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/BytePhantom12/muwafak_portfolio">Portfolio</a></p>
+  <img src="assets/premium-header.svg" width="100%" alt="Muwafak Abubakar. Data analytics, backend engineering and applied AI. Building reliable systems and turning data into insight." />
+  <p><strong><a href="https://github.com/BytePhantom12?tab=repositories">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/muwafak-abubakar-8504822a1/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/BytePhantom12/muwafak_portfolio">Portfolio</a></strong></p>
 </div>
 
-## Profile
-
-I build reliable, data-driven applications with a focus on analytics, backend systems, and machine learning. My current direction is applied AI engineering, with an emphasis on reproducible experiments and well-tested software.
-
-## Focus areas
-
-| Domain | Interests |
-| :--- | :--- |
-| **Data analytics** | Data preparation, SQL, visualization, KPI reporting |
-| **Machine learning & AI** | Predictive modeling, model evaluation, local LLMs and agents |
-| **Backend engineering** | REST APIs, relational databases, architecture and testing |
-| **Development infrastructure** | Containers, Linux, version control, reproducible workflows |
-
-## Technology stack
-
-<p align="left"><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,linux,git&amp;theme=light" alt="Python, FastAPI, PostgreSQL, Docker, Linux, Git" height="42" /></p>
-
-- **Languages:** Python · SQL · C++ · Java · JavaScript / TypeScript
-- **Data & ML:** Pandas · NumPy · scikit-learn · Jupyter · Matplotlib · Seaborn
-- **BI & visualization:** Power BI · Tableau · Excel
-- **Backend & storage:** FastAPI · PostgreSQL · REST APIs
-- **Tools:** Docker · Linux / WSL2 · Git · GitHub · VS Code
+I develop data-driven applications, backend systems, and machine learning solutions with an emphasis on reliability, reproducibility, and thoughtful system design.
 
 ## Selected work
 
-| Project | Description |
+<p align="center">
+  <a href="https://github.com/BytePhantom12/automated-sales-intelligence"><img src="assets/premium-sales.svg" width="48%" alt="Automated Sales Intelligence. Validated CSV imports, consistent KPI calculations, analytics dashboards and reproducible reporting. FastAPI, PostgreSQL and Next.js." /></a>
+  &nbsp;
+  <a href="https://github.com/BytePhantom12/phantom-ai"><img src="assets/premium-phantom.svg" width="48%" alt="Phantom AI, a local-first personal AI assistant in development. Python, FastAPI and Docker." /></a>
+</p>
+
+**[Automated Sales Intelligence](https://github.com/BytePhantom12/automated-sales-intelligence)** — a local analytics application that turns validated sales records into consistent dashboard metrics and reproducible reports.
+
+**[Phantom AI](https://github.com/BytePhantom12/phantom-ai)** — a modular local-first assistant exploring on-device intelligence, agent orchestration and tool integration. *In development.*
+
+## Technical expertise
+
+<p><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,ts,docker,linux,git&amp;theme=light" height="39" alt="Python, FastAPI, PostgreSQL, TypeScript, Docker, Linux and Git" /></p>
+
+| Area | Tools &amp; skills |
 | :--- | :--- |
-| **[Automated Sales Intelligence](https://github.com/BytePhantom12/automated-sales-intelligence)** | Sales analytics application with CSV validation, dashboards, and reproducible reports. |
-| **[Phantom AI](https://github.com/BytePhantom12/phantom-ai)** | Local-first personal AI assistant; exploring modular architecture and agentic systems. *In development.* |
-| **[Personal Portfolio](https://github.com/BytePhantom12/muwafak_portfolio)** | Web portfolio showcasing my software and data projects. |
+| **Analytics &amp; ML** | Python · SQL · Pandas · NumPy · scikit-learn · Power BI · Tableau |
+| **Backend engineering** | FastAPI · PostgreSQL · REST APIs · TypeScript |
+| **Infrastructure** | Docker · Linux / WSL2 · Git · GitHub |
+| **Additional tools** | C++ · Java · Jupyter · Matplotlib · Seaborn · Excel |
 
-## Research
+## Research & development
 
-**Training Data and the Stability of Hospital Readmission Predictions** · *In preparation*
+<img src="assets/premium-research.svg" width="100%" alt="Reliable machine learning research in preparation: training data and hospital readmission prediction stability." />
 
-Investigating how reduced training data affects individual prediction stability and calibration using public healthcare data. Focused on experimental design, statistical evaluation, and transparent reporting.
+**Training Data and the Stability of Hospital Readmission Predictions** — investigating how reduced training data affects prediction stability and calibration using public healthcare records. Research in preparation.
 
 ---
 
-**[View repositories](https://github.com/BytePhantom12?tab=repositories) · [Contribution activity](https://github.com/BytePhantom12#contribution-activity)**
+**[View all repositories](https://github.com/BytePhantom12?tab=repositories) &nbsp;·&nbsp; [GitHub activity](https://github.com/BytePhantom12#contribution-activity)**
